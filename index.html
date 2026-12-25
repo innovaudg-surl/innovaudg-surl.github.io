@@ -119,6 +119,7 @@ nav.main a:hover{background:var(--surface2)}
 .facts dt{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#9fd89f;font-weight:700}
 .facts dd{margin:3px 0 0;font-weight:600;color:#eaf4fb}
 .steps{background:var(--surface2);padding-top:72px}
+body[data-current-view="inicio"] .about-home{padding-top:56px}
 .steps-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:42px}
 .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
 .step .num{font-family:"Archivo",sans-serif;font-weight:900;font-size:2rem;color:var(--green);line-height:1}
@@ -377,21 +378,21 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
   </div>
 </section>
 
-<section id="nosotros" data-view="nosotros">
+<section class="about-home" id="nosotros" data-view="inicio nosotros">
   <div class="wrap">
     <p class="eyebrow">Nosotros</p>
     <h2 class="sec-title">La universidad y la empresa, trabajando juntas</h2>
     <div class="about-grid" style="margin-top:34px">
       <div class="body">
-        <p>INNOVAUDG S.U.R.L. es una sociedad unipersonal de responsabilidad limitada cuyo <strong>socio único es la Universidad de Granma</strong>. Constituida en 2022 y con domicilio social en Bayamo, nace para acercar la ciencia, la tecnología y la formación universitaria a las necesidades reales de las empresas, las instituciones y los actores del territorio.</p>
-        <p>Su actividad fundamental son los <strong>servicios profesionales, científicos y técnicos y de apoyo a las empresas</strong>, enmarcados en su objeto social aprobado. Eso le permite articular especialistas de distintas ramas —gestión, informática, agronomía, veterinaria, contabilidad, formación de posgrado, entre otras— según lo que cada cliente necesite.</p>
+        <p>INNOVAUDG S.U.R.L. es una sociedad mercantil cuyo <strong>socio único es la Universidad de Granma</strong>. Constituida en 2022 y con domicilio social en Bayamo, nace para acercar la ciencia, la tecnología y la formación universitaria a las necesidades reales de las empresas, las instituciones y los actores del territorio.</p>
+        <p>Su actividad fundamental son los <strong>servicios profesionales, científicos y técnicos y de apoyo a las empresas</strong>, enmarcados en su objeto social aprobado. Eso le permite articular especialistas de distintas ramas —gestión, informática, agronomía, veterinaria, contabilidad, entre otras— según lo que cada cliente necesite.</p>
         <p>Si usted dirige una empresa, una mipyme, una cooperativa o una institución, o está emprendiendo un proyecto, en INNOVAUDG encontrará un interlocutor único para convertir el conocimiento en resultados prácticos.</p>
       </div>
       <aside class="facts" aria-label="Datos de la empresa">
         <h3>Datos de la empresa</h3>
         <dl>
           <div><dt>Denominación</dt><dd>INNOVAUDG S.U.R.L.</dd></div>
-          <div><dt>Forma jurídica</dt><dd>Sociedad unipersonal de responsabilidad limitada</dd></div>
+          <div><dt>Forma jurídica</dt><dd>Sociedad mercantil</dd></div>
           <div><dt>Socio único</dt><dd>Universidad de Granma</dd></div>
           <div><dt>Constituida</dt><dd>2022</dd></div>
           <div><dt>Domicilio social</dt><dd>Carretera Central, vía Holguín, km 1, Campus 2, Bayamo, Granma, Cuba</dd></div>
@@ -401,7 +402,7 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
   </div>
 </section>
 
-<section class="steps" data-view="nosotros">
+<section class="steps" data-view="inicio nosotros">
   <div class="wrap">
     <p class="eyebrow">Forma de trabajo</p>
     <h2 class="sec-title">Así trabajamos con usted, en cinco pasos</h2>
@@ -422,23 +423,23 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
     <p class="sec-lead">Un equipo directivo y comercial cercano, que coordina a los especialistas según cada servicio contratado.</p>
     <div class="team-grid">
       <article class="person">
-        <h3>Yoili Traba Ravelo</h3>
+        <h3>Doctora en Ciencias Yoili Traba Ravelo</h3>
         <p class="role">Directora General</p>
       </article>
       <article class="person">
-        <h3>Juan Pablo Tamayo García</h3>
+        <h3>Máster Juan Pablo Tamayo García</h3>
         <p class="role">Especialista en Gestión de Recursos Humanos</p>
       </article>
       <article class="person">
-        <h3>Rubén Villegas Chádez</h3>
+        <h3>Doctor en Ciencias Rubén Villegas Chádez</h3>
         <p class="role">Gestor Comercial</p>
       </article>
       <article class="person">
-        <h3>Camilo Villegas Martínez</h3>
+        <h3>EPG Camilo Villegas Martínez</h3>
         <p class="role">Gestor Comercial</p>
       </article>
       <article class="person">
-        <h3>Adelaini Torres León</h3>
+        <h3>Máster Adelaini Torres León</h3>
         <p class="role">Contadora</p>
       </article>
     </div>
@@ -504,7 +505,7 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
         <span><a href="mailto:innovaudg.surl@gmail.com">innovaudg.surl@gmail.com</a></span>
       </div>
     </div>
-    <p class="copy">© <span id="year">2026</span> INNOVAUDG S.U.R.L. — Sociedad unipersonal de responsabilidad limitada, socio único: Universidad de Granma.</p>
+    <p class="copy">© <span id="year">2026</span> INNOVAUDG S.U.R.L. — Sociedad mercantil, socio único: Universidad de Granma.</p>
   </div>
 </footer>
 
@@ -560,7 +561,8 @@ var viewTitles = {
 };
 function showView(name) {
   if (!viewTitles.hasOwnProperty(name)) name = 'inicio';
-  viewEls.forEach(function (el) { el.hidden = el.getAttribute('data-view') !== name; });
+  document.body.setAttribute('data-current-view', name);
+  viewEls.forEach(function (el) { el.hidden = (' ' + el.getAttribute('data-view') + ' ').indexOf(' ' + name + ' ') === -1; });
   navLinks.forEach(function (a) {
     var active = a.getAttribute('href') === '#' + name;
     a.classList.toggle('active', active);
