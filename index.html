@@ -109,15 +109,10 @@ nav.main a:hover{background:var(--surface2)}
 .panel li svg{flex:none;margin-top:4px;color:var(--green-d)}
 @media (prefers-color-scheme:dark){.panel li svg{color:#7dd87d}}
 .panel .note{margin-top:22px;background:var(--surface2);border-radius:14px;padding:16px 20px;font-size:.96rem}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.about-grid{max-width:78ch}
 .about-grid p+p{margin-top:16px}
 .about-grid .body{color:var(--muted);font-size:1.05rem}
 .about-grid .body strong{color:var(--ink)}
-.facts{background:var(--navy);color:#fff;border-radius:var(--radius);padding:32px}
-.facts h3{color:#fff;font-size:1.2rem;margin-bottom:20px}
-.facts dl{margin:0;display:grid;gap:18px}
-.facts dt{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#9fd89f;font-weight:700}
-.facts dd{margin:3px 0 0;font-weight:600;color:#eaf4fb}
 .steps{background:var(--surface2);padding-top:72px}
 body[data-current-view="inicio"] .about-home{padding-top:56px}
 .steps-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:42px}
@@ -133,7 +128,7 @@ body[data-current-view="inicio"] .about-home{padding-top:56px}
 .contact .sec-title,.contact h3{color:#fff}
 .contact .sec-lead{color:#cfe4f3}
 .contact .eyebrow{color:#8fe38f}
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:42px}
 .c-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:28px 26px}
 .c-card .role-tag{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#9fd89f;font-weight:700}
 .c-card h3{font-size:1.25rem;margin:8px 0 4px}
@@ -167,7 +162,6 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
   .hero-logo img{width:190px}
   .hero-logo figcaption{display:none}
   .hero h1{max-width:none}
-  .about-grid{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr}
   .foot{grid-template-columns:1fr;gap:26px}
   .postgrad{padding:24px 22px}
@@ -387,16 +381,6 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
         <p>Su actividad fundamental son los <strong>servicios profesionales, científicos y técnicos y de apoyo a las empresas</strong>, enmarcados en su objeto social aprobado. Eso le permite articular especialistas de distintas ramas —gestión, informática, agronomía, veterinaria, contabilidad, entre otras— según lo que cada cliente necesite.</p>
         <p>Si usted dirige una empresa, una mipyme, una cooperativa o una institución, o está emprendiendo un proyecto, en INNOVAUDG encontrará un interlocutor único para convertir el conocimiento en resultados prácticos.</p>
       </div>
-      <aside class="facts" aria-label="Datos de la empresa">
-        <h3>Datos de la empresa</h3>
-        <dl>
-          <div><dt>Denominación</dt><dd>INNOVAUDG S.U.R.L.</dd></div>
-          <div><dt>Forma jurídica</dt><dd>Sociedad mercantil</dd></div>
-          <div><dt>Socio único</dt><dd>Universidad de Granma</dd></div>
-          <div><dt>Constituida</dt><dd>2022</dd></div>
-          <div><dt>Domicilio social</dt><dd>Carretera Central, vía Holguín, km 1, Campus 2, Bayamo, Granma, Cuba</dd></div>
-        </dl>
-      </aside>
     </div>
   </div>
 </section>
@@ -449,7 +433,7 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
   <div class="wrap">
     <p class="eyebrow">Contacto</p>
     <h2 class="sec-title">Hablemos de su proyecto</h2>
-    <p class="sec-lead">Para solicitar un servicio, contacte directamente con la dirección o con cualquiera de nuestros gestores comerciales.</p>
+    <p class="sec-lead">Para solicitar un servicio, contacte directamente con la dirección o con cualquiera de nuestros gestores comerciales; para temas de recursos humanos, con nuestro especialista en esa área.</p>
     <div class="contact-grid">
       <article class="c-card">
         <p class="role-tag">Dirección</p>
@@ -481,6 +465,16 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
           <a class="btn btn-ghostw" href="tel:+5352071999">Llamar</a>
         </div>
       </article>
+      <article class="c-card">
+        <p class="role-tag">Recursos Humanos</p>
+        <h3>Especialista en Recursos Humanos</h3>
+        <p class="who">Juan Pablo Tamayo García</p>
+        <p class="phone">+53 5 0957800</p>
+        <div class="actions">
+          <a class="btn btn-wa" href="https://wa.me/5350957800?text=Hola%2C%20quiero%20contactar%20con%20Recursos%20Humanos%20de%20INNOVAUDG." target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-ghostw" href="tel:+5350957800">Llamar</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -501,6 +495,7 @@ footer{background:#041d36;color:#b9d2e6;padding:52px 0 calc(40px + max(env(safe-
         <span>Dirección: <a href="tel:+5350957811">+53 5 0957811</a></span>
         <span>Gestor Comercial (Rubén): <a href="tel:+5350957701">+53 5 0957701</a></span>
         <span>Gestor Comercial (Camilo): <a href="tel:+5352071999">+53 5 2071999</a></span>
+        <span>Recursos Humanos (Juan Pablo): <a href="tel:+5350957800">+53 5 0957800</a></span>
         <span><a href="mailto:innovaudg.surl@gmail.com">innovaudg.surl@gmail.com</a></span>
       </div>
     </div>
